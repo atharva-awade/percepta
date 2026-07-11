@@ -1,0 +1,5 @@
+# Development dependencies (in addition to requirements.txt)
+-r requirements.txt
+
+pytest>=7.4
+ruff>=0.3
